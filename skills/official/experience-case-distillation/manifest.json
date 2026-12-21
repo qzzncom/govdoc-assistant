@@ -1,0 +1,43 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.experience-case-distillation",
+  "name": "经验材料做法提炼",
+  "description": "从一个小切口的真实做法中提炼机制、成效、条件和可借鉴边界。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "经验材料",
+      "典型材料",
+      "交流发言"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "经验交流",
+      "典型做法",
+      "案例提炼"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

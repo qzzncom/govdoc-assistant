@@ -1,0 +1,22 @@
+{
+  "title": "领导讲话场景起草",
+  "shortDescription": "根据讲话者身份、会议位置、听众和目的选择结构、语气和行动重点。",
+  "categories": [
+    "公文写作",
+    "领导讲话"
+  ],
+  "suitableFor": [
+    "部署讲话",
+    "总结讲话",
+    "礼仪致辞"
+  ],
+  "notFor": [
+    "推断领导未授权立场",
+    "照抄旧讲话"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

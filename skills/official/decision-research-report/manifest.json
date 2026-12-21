@@ -1,0 +1,43 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.decision-research-report",
+  "name": "调研材料决策成稿",
+  "description": "将调查、访谈和数据整理为问题明确、证据可追溯、建议可执行的调研稿。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "调研报告",
+      "调查报告",
+      "专题研究稿"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "调研",
+      "调查研究",
+      "决策参考"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

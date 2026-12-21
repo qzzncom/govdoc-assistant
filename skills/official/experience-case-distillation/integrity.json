@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.experience-case-distillation",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:16562ef9e1c25b06cac61e852a532c8d1e8adec2e75b18c2f0b3f122696decbb",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:4ceda5fb566eedb43413f7bc92531d927cad5434ca44acafa0ee23307e04fa1d",
+    "marketplace.json": "sha256:f042100c1a38e2b8896736cef08e31695a0851d7004faad3d18d403ff7b589f3",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:1e7eaedaaf8eaf90e10c3cc05165a4701ee1ce99d02094515a385adaf8c0a0bd",
+    "SKILL.md": "sha256:888605d25bf18234bdf74212d3de1b8d3cb2b2e8626cb31218d7683a1d7bd04c"
+  }
+}

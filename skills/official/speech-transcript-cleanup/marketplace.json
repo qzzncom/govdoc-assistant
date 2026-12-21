@@ -1,0 +1,21 @@
+{
+  "title": "口语讲话整理",
+  "shortDescription": "把录音转写稿整理为保留原意和个人风格的可审阅文稿。",
+  "categories": [
+    "公文写作",
+    "讲话整理"
+  ],
+  "suitableFor": [
+    "录音转写后整理",
+    "即席发言归档"
+  ],
+  "notFor": [
+    "无原始讲话的代写",
+    "替讲话人新增立场"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

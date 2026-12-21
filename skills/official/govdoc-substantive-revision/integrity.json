@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.govdoc-substantive-revision",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:475c53c2d23ce7c67013af13a538be6962337a4ee2c4395ab9a45a9dd00a1d27",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:91a8e7e65578ed64dd7f0394bfd442eb0ceb741ca90e5c76a0d39d49aae74006",
+    "marketplace.json": "sha256:0ec2a753ebd53610bb28c1a651fd0f53a0493124b49b70a4faddc9670dc5689e",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:d84e2a0b17ea24cccce4b1a64e578eef1f50b30201c9ef4e81179a2b23cad00e",
+    "SKILL.md": "sha256:fd88a9c5865b464d6c2bca94e3205108b82327a369d6bae6cad4b99e47a8bd49"
+  }
+}

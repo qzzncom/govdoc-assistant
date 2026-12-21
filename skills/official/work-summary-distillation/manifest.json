@@ -1,0 +1,10 @@
+{
+  "format": "qzzn-skill", "schemaVersion": 2, "version": 2, "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.work-summary-distillation", "name": "工作总结提炼",
+  "description": "从任务、数据、案例和问题材料中提炼成效、经验、不足和后续方向，避免流水账。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": { "mode": "auto", "docTypes": ["工作总结", "情况汇报", "汇报材料", "经验材料"], "scenarios": [], "topicKeywords": ["年度总结", "阶段总结", "专项总结", "经验提炼"], "priority": 80 },
+  "runtime": { "instructionsFile": "SKILL.md", "rulesFile": "rules.json", "stages": ["outline", "draft", "review"] },
+  "privacy": { "mayExportRawDocuments": false, "containsOrganizationProfile": false, "containsOriginalExamples": false, "privacyTermsIncluded": false },
+  "compatibility": { "minimumAppVersion": "0.14.0" }
+}

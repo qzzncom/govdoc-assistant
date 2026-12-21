@@ -1,0 +1,25 @@
+{
+  "name": "qzzn-govdoc",
+  "productName": "求知指南公文助手",
+  "description": "本地优先、可追溯、可学习的中文公文智能工作台",
+  "author": "QZZN",
+  "private": true,
+  "license": "AGPL-3.0-only OR LicenseRef-QZZN-Commercial",
+  "type": "module",
+  "version": "0.21.0-rc.16",
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "dev": "cargo run --locked --manifest-path apps/gpui/Cargo.toml --release",
+    "build": "cargo build --release --locked --manifest-path apps/gpui/Cargo.toml",
+    "test:rust": "cargo test --workspace --locked --release --manifest-path apps/gpui/Cargo.toml",
+    "prepare:harness-runtime": "node scripts/prepare-harness-runtime.mjs",
+    "prepare:qwen-runtime": "node scripts/prepare-qwen-runtime.mjs",
+    "package:app": "node scripts/package-rust.mjs",
+    "dist:mac": "node scripts/package-rust.mjs --dmg",
+    "test": "cargo test --workspace --locked --release --manifest-path apps/gpui/Cargo.toml",
+    "prepare:gpui": "node scripts/prepare-gpui.mjs --standalone"
+  },
+  "dependencies": {
+    "tar": "8.1.7"
+  }
+}

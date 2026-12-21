@@ -1,0 +1,43 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.work-briefing-drafting",
+  "name": "工作汇报重点成稿",
+  "description": "围绕听汇报者的决策需要筛选重点，同时呈现成绩、问题、请求和承诺。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "汇报材料",
+      "工作汇报",
+      "表态发言"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "工作汇报",
+      "向上汇报",
+      "口头汇报"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

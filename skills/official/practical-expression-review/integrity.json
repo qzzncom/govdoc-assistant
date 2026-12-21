@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.practical-expression-review",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:1c23d9192a66b2b0a2ab26fb280b62a3129a1cd29c48b0eaba5b9b02bc48e9de",
+    "evals/rubric.json": "sha256:09b6834801f4d47acac32bac92d66054d131384cfa6742cedacc51d4f2cfe26b",
+    "learning.json": "sha256:5aa10e6888f122bec748d2d53a4d426288d5d1ee7a77c7f83f955b08f67f70a5",
+    "manifest.json": "sha256:14bc0df641aee1d16e2c4319fcaa746543a83a0fb63c124bf28b4f09472916a2",
+    "marketplace.json": "sha256:dd632381f242814b43e3017d4350f5744f04c2e68f8b3f73adc1b3a74d647f2b",
+    "NOTICE": "sha256:0916991118be22b44079da601ba10112184f7de4e8bc317eb8610dbd19c40cf9",
+    "rules.json": "sha256:5db712b0cf8e6feff219190959a9e4c231224f20a79ea45400606ab36bebb6bc",
+    "SKILL.md": "sha256:e90bc287aed42efe01fbc6374e278c7607d1e35e7dba39348369fdbc3d7ee4e7"
+  }
+}

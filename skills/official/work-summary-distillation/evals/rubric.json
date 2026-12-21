@@ -1,0 +1,1 @@
+{ "format": "qzzn-skill-eval-rubric", "version": 1, "criteria": [{ "id": "scope", "label": "范围与口径", "weight": 20 }, { "id": "evidence", "label": "事实可追溯", "weight": 35 }, { "id": "synthesis", "label": "提炼而非堆料", "weight": 30 }, { "id": "balance", "label": "成效问题平衡", "weight": 15 }], "passScore": 80 }

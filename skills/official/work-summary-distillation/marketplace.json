@@ -1,0 +1,6 @@
+{
+  "title": "工作总结提炼", "shortDescription": "把分散工作材料提炼成可追溯的成效、经验、问题和后续安排。",
+  "longDescription": "适用于年度、阶段或专项工作已经发生并有可核验材料的场景。Skill 会先锁定范围和数据口径，再帮助选择提炼主轴，建立事实、成效、经验和问题之间的关系。",
+  "categories": ["公文写作", "工作总结", "材料提炼"], "suitableFor": ["年度总结", "专项总结", "阶段汇报"], "notFor": ["编造成绩", "个人考核定级"],
+  "publisher": "求知指南", "certification": "QZZN 试点", "releaseVersion": "1.0.0", "updatedAt": "2026-08-27T00:00:00.000Z", "language": "zh-CN"
+}

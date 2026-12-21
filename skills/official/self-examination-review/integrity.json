@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.self-examination-review",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:22f3488ce1acfd6c6747dadfbe65b3625524ce53badaca75f13a66be53ce499e",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:86c3049e6740dd6b43ff5b6f3062a2d175edb29805e1ecc72ec8223a19bb6701",
+    "marketplace.json": "sha256:dd5efb12f820e41afa74725225a4745906ae55d7141d23aeae64e8478dec7356",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:19ab08fac0db14f612fe14cc3bfabb5863c9e8ea95692af3fe8ee756a1d6aa8c",
+    "SKILL.md": "sha256:16feac7178450b7d49b3827f1aabefc3b5c8ddebc966f3308c47170758fbc405"
+  }
+}

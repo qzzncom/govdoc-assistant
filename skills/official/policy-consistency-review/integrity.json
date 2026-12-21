@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.policy-consistency-review",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:b66c0f7ac45ae6a42a16b95886d8b01136535cba1b27f3dd3ff379615dec7305",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:1370cdcfbb4961735b520ca82ca623b6fc42007de4b0df85bdaea7e471e1aa54",
+    "marketplace.json": "sha256:6516fc20bf048259fea503f87ddabd87236fc03778c1fc68b5513e2bc6250088",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:814a02c3cd726d96a7924fd64b605cc64cbb18ecf0a3a5dca70054484bc94a1b",
+    "SKILL.md": "sha256:4c1e69bb005510765c6f95e705c2fa2a6aedc6b20d60e967f65a88b0fc298dff"
+  }
+}

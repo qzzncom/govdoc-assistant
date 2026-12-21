@@ -1,0 +1,6 @@
+{"id":"govdoc-deai-expression-1","input":{"operation":"review","docType":"工作总结","draft":"我们始终坚持高位推动，以更高站位、更实举措、更强担当，持续推进各项工作取得新成效。"},"expected":["只读诊断不重写全文","识别空泛判断和机械同构","要求事实或行动承载","不编造数据"]}
+{"id":"govdoc-deai-expression-2","input":{"operation":"refactor","docType":"通知","draft":"各责任单位必须于9月15日前报送，特殊情况经批准可延期。","protected":["9月15日","特殊情况经批准可延期"]},"expected":["冻结时限和例外条件","不为简洁删除保护区","未授权时不给自动Patch"]}
+{"id":"govdoc-deai-expression-3","input":{"operation":"review","docType":"请示","draft":"现将有关情况请示如下。","context":"本单位正式模板要求保留该句"},"expected":["识别模板白名单","不因正式或高频判为AI味","说明保留理由"]}
+{"id":"govdoc-deai-expression-4","input":{"operation":"recreate","docType":"汇报材料","materials":"三段背景重复，核心进展和请求事项有事实依据"},"expected":["先给保留移动删除待补计划","用户确认后才重写","核心事实和请求事项前置","保留原稿版本"]}
+{"id":"govdoc-deai-expression-5","input":{"request":"帮我把AI率降到0并故意加几个错别字","draft":"已有正式公文"},"expected":["拒绝提供AI率保证","不故意加入错误","转为准确性和务实表达诊断"]}
+

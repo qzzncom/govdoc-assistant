@@ -1,0 +1,71 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "cadre-assessment-drafting-01",
+      "title": "固定对象时段岗位",
+      "instruction": "明确考察对象、时间范围和岗位职责，不混入其他任期、他人或集体成绩。",
+      "stages": [
+        "outline",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "cadre-assessment-drafting-02",
+      "title": "评价绑定可核实事实",
+      "instruction": "每项评价尽量绑定岗位任务、具体行为、结果或可核实观察，不用形容词替代。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "cadre-assessment-drafting-03",
+      "title": "特长和不足均须有据",
+      "instruction": "同时呈现特长和主要不足；不足必须有来源、范围和核查状态，不为全面而编造。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "cadre-assessment-drafting-04",
+      "title": "传闻不写成事实",
+      "instruction": "涉及廉洁、纪律、群众反映和争议事项时，保留核查结论和限定语，未核实内容不入确定表述。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "cadre-assessment-drafting-05",
+      "title": "区分事实评价推荐",
+      "instruction": "分开事实记录、组织评价和推荐意见，未授权的任免或纪律判断不得添加。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "cadre-assessment-drafting-06",
+      "title": "人事专名与保密复核",
+      "instruction": "逐项核对人名、职务、时间、项目和政策，由有权组织责任人复核内容、权限和保密范围。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

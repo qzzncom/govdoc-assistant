@@ -1,0 +1,15 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    { "id": "toc-01", "title": "总标题管住全文", "instruction": "总标题必须概括全文的中心任务或核心判断，不得只覆盖某一个亮点。", "rationale": "避免标题外延小于正文。", "stages": ["outline", "draft", "review"], "priority": 100, "required": true },
+    { "id": "toc-02", "title": "上下级外延成立", "instruction": "一级标题必须直接服务总标题，二级标题必须落在所属一级标题的范围内。", "stages": ["outline", "review"], "priority": 95, "required": true },
+    { "id": "toc-03", "title": "同层标题互不交叉", "instruction": "同层标题应互相排斥；若两项反复使用同一批核心事实，应合并或重新确定分类边界。", "stages": ["outline", "review"], "priority": 95, "required": true },
+    { "id": "toc-04", "title": "同层使用同一分类标准", "instruction": "同一层级统一按任务、做法、成效、问题或要求中的一种维度划分，不把不同维度并列。", "stages": ["outline", "review"], "priority": 90, "required": true },
+    { "id": "toc-05", "title": "明确标题间主关系", "instruction": "标题之间应有可解释的并列、递进、总分或因果关系，并据此排列顺序。", "stages": ["outline", "review"], "priority": 85 },
+    { "id": "toc-06", "title": "标题必须有正文支撑", "instruction": "每个标题都要能定位到相应的事实、观点、措施或结论；无支撑的修辞性标题应删除或改写。", "stages": ["outline", "draft", "review"], "priority": 90, "required": true },
+    { "id": "toc-07", "title": "准确优先于工整", "instruction": "同层标题可保持相近句式和长度，但不得为对仗、押韵或凑数字牺牲语义准确性。", "stages": ["draft", "review"], "priority": 80 },
+    { "id": "toc-08", "title": "目的和成效不得臆造", "instruction": "采用‘措施—目的’或‘措施—成效’式标题时，目的和成效必须可从任务材料追溯。", "stages": ["outline", "draft", "review"], "priority": 90, "required": true },
+    { "id": "toc-09", "title": "成稿后回读标题", "instruction": "正文完成后逐项回读标题和对应段落；若标题调整改变主旨，同步回到提纲和正文修正。", "stages": ["review"], "priority": 85, "required": true }
+  ]
+}

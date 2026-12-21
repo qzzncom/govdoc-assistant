@@ -1,0 +1,72 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "govdoc-substantive-revision-01",
+      "title": "先定义写作任务",
+      "instruction": "动笔前写清文稿给谁看、要解决什么、希望读者做什么。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "govdoc-substantive-revision-02",
+      "title": "段落只承担一个主要功能",
+      "instruction": "合并重复事实，将背景、问题、判断、措施和请求按读者路径重排。",
+      "stages": [
+        "outline",
+        "draft"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "govdoc-substantive-revision-03",
+      "title": "重点内容要有证据",
+      "instruction": "重点判断配事实、数据或案例；无来源或口径冲突的内容改为待核。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "govdoc-substantive-revision-04",
+      "title": "压缩不删必要限定",
+      "instruction": "先删客套话、同义重复和无关背景，保留法律政策限定、例外和责任边界。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "govdoc-substantive-revision-05",
+      "title": "行动要素缺失则回问",
+      "instruction": "对为什么、做什么、谁来做、何时完成和如何反馈的缺项提出补料问题，不臆补。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "govdoc-substantive-revision-06",
+      "title": "双视角复核",
+      "instruction": "同时以作者视角检查准确性，以受文者视角检查可理解性和可执行性。",
+      "stages": [
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    }
+  ]
+}

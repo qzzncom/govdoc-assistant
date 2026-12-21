@@ -1,0 +1,22 @@
+{
+  "title": "问题措施闭环设计",
+  "shortDescription": "把已确认问题转化为有对象、动作、责任、时限和检查条件的措施。",
+  "categories": [
+    "公文写作",
+    "措施设计"
+  ],
+  "suitableFor": [
+    "整改方案",
+    "对策建议",
+    "任务闭环"
+  ],
+  "notFor": [
+    "无问题证据的政策生成",
+    "代替预算和法律审查"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

@@ -1,0 +1,46 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.issue-to-action-plan",
+  "name": "问题措施闭环设计",
+  "description": "把已确认问题转化为有对象、动作、责任、时限和检查条件的措施。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "工作方案",
+      "实施方案",
+      "意见",
+      "调研报告",
+      "汇报材料"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "解决措施",
+      "整改措施",
+      "闭环",
+      "责任时限"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

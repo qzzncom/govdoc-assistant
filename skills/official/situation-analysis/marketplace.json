@@ -1,0 +1,21 @@
+{
+  "title": "形势研判与问题分析",
+  "shortDescription": "将宏观、行业、本地和横向对标材料整理为有证据等级的趋势、差距和任务判断。",
+  "categories": [
+    "公文写作",
+    "形势分析"
+  ],
+  "suitableFor": [
+    "工作会议形势分析",
+    "年度部署研判"
+  ],
+  "notFor": [
+    "无来源预测",
+    "自动政治或责任定性"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

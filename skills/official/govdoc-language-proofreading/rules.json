@@ -1,0 +1,67 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "govdoc-language-proofreading-01",
+      "title": "先检句子主干",
+      "instruction": "长句先提取主谓宾，再恢复修饰成分，检查成分残缺和搭配。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "govdoc-language-proofreading-02",
+      "title": "介词和两面词对应",
+      "instruction": "检查介词结构是否吞掉主语，以及‘是否、能否、成败’等两面词是否前后对应。",
+      "stages": [
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "govdoc-language-proofreading-03",
+      "title": "指代必须唯一",
+      "instruction": "每个代词都应唯一指向对象，有歧义时改用明确名词。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 85,
+      "required": true
+    },
+    {
+      "id": "govdoc-language-proofreading-04",
+      "title": "标点按句法处理",
+      "instruction": "引号、书名号、括号、破折号和分项标点按当前规范与句法关系处理，不全局盲替换。",
+      "stages": [
+        "review"
+      ],
+      "priority": 80
+    },
+    {
+      "id": "govdoc-language-proofreading-05",
+      "title": "数字同时校含义和格式",
+      "instruction": "日期、金额、比例、单位和序号分别检查含义、口径和格式一致性。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "govdoc-language-proofreading-06",
+      "title": "修改后回读上下文",
+      "instruction": "每处修改后回读本段和相邻段，确认未引入新指代、范围或逻辑问题。",
+      "stages": [
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    }
+  ]
+}

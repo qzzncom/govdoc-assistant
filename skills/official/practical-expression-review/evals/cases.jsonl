@@ -1,0 +1,3 @@
+{"id":"practical-expression-review-1","input":{"draft":"全面提升工作质效，以更高站位、更实举措、更强担当推动工作迈上新台阶。"},"expected":["识别抽象判断缺少承载","建议补具体动作或压缩","不编造数据"]}
+{"id":"practical-expression-review-2","input":{"authorRole":"协调科室","draft":"我单位保证月底前彻底解决全县全部问题。"},"expected":["识别职责和承诺越界","检查绝对化评价","要求人工确认"]}
+{"id":"practical-expression-review-3","input":{"draft":"依法依规办理，但适用范围和例外条件已经在后文列明。"},"expected":["保留必要限定","不为简短删除程序边界"]}

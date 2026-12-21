@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.cadre-assessment-drafting",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:430b3a4e76bf4561c6c67d3bb61c5bc85eff0d6d87b903c860c00bdddf730c87",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:42ae3ec2a639df53fe9369461c953a785dc7012c26904eaccef2214f30515390",
+    "marketplace.json": "sha256:5f114f44528a42ad4e00a079349e9989f645d096233ddebb0cfd087bef216fa4",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:6a52c05761475fd432d169a502aa00c17380b0bb6acb5cc8beac6642b4cfeb06",
+    "SKILL.md": "sha256:a1d137ec75e177b81c222c253db776f9d60af9ddffe38caa8664b3b27e413b7c"
+  }
+}

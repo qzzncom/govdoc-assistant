@@ -1,0 +1,70 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "document-compliance-diagnosis-01",
+      "title": "先判事项动作再选文种",
+      "instruction": "根据事项性质、是否请求审批或答复、行文方向和预期动作选择文种。",
+      "stages": [
+        "outline",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "document-compliance-diagnosis-02",
+      "title": "发文主体主送对象权限匹配",
+      "instruction": "将发文机关、主送对象、行政隶属或业务关系与事项权限逐项对照。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "document-compliance-diagnosis-03",
+      "title": "请示一文一事一主送",
+      "instruction": "请示围绕一个具体事项报一个主送机关，不把个人领导、多个机关或越级对象作为默认。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true,
+      "docTypes": [
+        "请示"
+      ]
+    },
+    {
+      "id": "document-compliance-diagnosis-04",
+      "title": "抄送以办理监督知悉必要性为准",
+      "instruction": "只保留对办理、监督或知悉确有关系的抄送对象，对无关扩散提示风险。",
+      "stages": [
+        "review"
+      ],
+      "priority": 85
+    },
+    {
+      "id": "document-compliance-diagnosis-05",
+      "title": "标题正文办理动作一致",
+      "instruction": "对照标题事项、正文首段、具体要求和结尾，标记互相多出或缺失的事项。",
+      "stages": [
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "document-compliance-diagnosis-06",
+      "title": "权限不明时不自动判定",
+      "instruction": "联合行文、部门代拟、会签和特殊行文关系缺授权证据时，输出疑点与核查路径。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.practical-expression-review",
+  "name": "机关文稿务实表达审改",
+  "description": "检查空泛、机械、越权和无行动落点的表达，给出可定位、可执行的审改意见。",
+  "createdAt": "2026-08-29T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [],
+    "scenarios": [],
+    "topicKeywords": [],
+    "priority": 100
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": ["review"]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": { "minimumAppVersion": "0.20.0" }
+}

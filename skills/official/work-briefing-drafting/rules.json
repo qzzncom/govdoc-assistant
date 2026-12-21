@@ -1,0 +1,70 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "work-briefing-drafting-01",
+      "title": "以听者决策需要定重点",
+      "instruction": "先回答听者为何听、需作何判断或决定，不按本单位工作目录平均铺开。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "work-briefing-drafting-02",
+      "title": "结论和核心变化前置",
+      "instruction": "先报总体判断、核心进展或需要决策的事项，再补数据、问题和请求。",
+      "stages": [
+        "draft"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "work-briefing-drafting-03",
+      "title": "突出特色但不抢功",
+      "instruction": "分清上级部署、本单位工作、协作部门和客观条件的贡献，用事实表现特色。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 85
+    },
+    {
+      "id": "work-briefing-drafting-04",
+      "title": "重大问题不因限时而隐藏",
+      "instruction": "成绩、问题、风险和请求按决策价值取舍，重大风险不得为控制篇幅而删除。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "work-briefing-drafting-05",
+      "title": "口头稿与书面稿同口径",
+      "instruction": "口头稿用短句、少层次和自然过渡，但与书面稿的数据、事实和风险提示保持一致。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 85
+    },
+    {
+      "id": "work-briefing-drafting-06",
+      "title": "请求和承诺不越权",
+      "instruction": "结尾明确需领导决策、后续反馈或本单位动作，未授权资源和跨部门事项标待协调。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

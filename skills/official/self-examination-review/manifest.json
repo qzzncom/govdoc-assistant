@@ -1,0 +1,42 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.self-examination-review",
+  "name": "对照检查材料校核",
+  "description": "把已核实问题、根源和整改措施建立一一映射，删除旧模板和空泛表态。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "对照检查材料",
+      "班子对照检查材料"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "对照检查",
+      "问题查摆",
+      "整改措施"
+    ],
+    "priority": 95
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "review",
+      "draft"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

@@ -1,0 +1,1 @@
+{ "format": "qzzn-skill-eval-rubric", "version": 1, "criteria": [{ "id": "fidelity", "label": "忠于会议结论", "weight": 40 }, { "id": "actionability", "label": "事项可执行", "weight": 30 }, { "id": "verification", "label": "关键信息可核对", "weight": 20 }, { "id": "closure", "label": "审批督办闭环", "weight": 10 }], "passScore": 85 }

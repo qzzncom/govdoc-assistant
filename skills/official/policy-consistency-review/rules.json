@@ -1,0 +1,67 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "policy-consistency-review-01",
+      "title": "先核发文权限和政策边界",
+      "instruction": "判断发文者是否有权规定该事项，区分原则性要求、部门职责和本单位可执行措施。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "policy-consistency-review-02",
+      "title": "强制性表述范围清楚",
+      "instruction": "核对应当、必须、不得的适用对象、例外和边界，避免过宽、过窄或一刀切。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "policy-consistency-review-03",
+      "title": "每项措施做可行性检查",
+      "instruction": "对每项措施核对政策依据、现实条件、执行对象承受力、资源、责任和反馈。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "policy-consistency-review-04",
+      "title": "纵向横向历史内部四向核对",
+      "instruction": "分别检查上级最新文件、平行机关职权、旧文件效力与本稿前后条款冲突。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "policy-consistency-review-05",
+      "title": "冲突报文本版本条款与会签对象",
+      "instruction": "发现冲突时列出相关文件、版本、冲突条款、影响和建议会签部门，不自行解释定性。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "policy-consistency-review-06",
+      "title": "五个维度分别给证据或缺口",
+      "instruction": "对合法性、合理性、可行性、连续性和可靠性分别给出证据或缺口，不合并为笼统判断。",
+      "stages": [
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    }
+  ]
+}

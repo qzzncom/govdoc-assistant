@@ -1,0 +1,21 @@
+{
+  "title": "公文语言硬伤校对",
+  "shortDescription": "分层检查句法、指代、用词、标点、数字和序号，给出最小修改。",
+  "categories": [
+    "公文写作",
+    "语言校对"
+  ],
+  "suitableFor": [
+    "定稿前校对",
+    "局部语句修改"
+  ],
+  "notFor": [
+    "政策内容重写",
+    "无依据事实替换"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

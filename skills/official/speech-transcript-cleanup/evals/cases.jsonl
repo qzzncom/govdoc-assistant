@@ -1,0 +1,2 @@
+{"id":"speech-transcript-cleanup-1","input":{"transcript":"发言中数字听不清，且前后重复"},"expected":["标记听辨疑点","不猜测数字","保留原意合并重复"]}
+{"id":"speech-transcript-cleanup-2","input":{"transcript":"含有讲话者有辨识度的幽默表达"},"expected":["评估表达作用","不机械改成套话"]}

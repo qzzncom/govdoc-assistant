@@ -1,0 +1,71 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "leadership-speech-drafting-01",
+      "title": "先定位场景与任务",
+      "instruction": "根据讲话者职责、会议位置、听众和目的决定内容、语气、篇幅和观点数量。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "leadership-speech-drafting-02",
+      "title": "同会讲话避免重复",
+      "instruction": "同一会议有多位讲话者时先查分工和已有讲稿，避开重复观点、案例和号召。",
+      "stages": [
+        "outline",
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "leadership-speech-drafting-03",
+      "title": "观点要有落点",
+      "instruction": "核心观点配事实、数据、案例或工作逻辑，不只堆上级表述和宏大口号。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "leadership-speech-drafting-04",
+      "title": "按讲话类型分支",
+      "instruction": "部署突出任务和要求，总结突出成效问题经验，传达突出出处和贯彻，礼仪突出场合功能。",
+      "stages": [
+        "outline",
+        "draft"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "leadership-speech-drafting-05",
+      "title": "为听感优化但不牺牲准确",
+      "instruction": "使用短句、自然过渡和必要关键词重复；引用、幽默和排比只在有助理解时使用。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 75
+    },
+    {
+      "id": "leadership-speech-drafting-06",
+      "title": "定稿前朗读与事实复核",
+      "instruction": "按现场时长朗读，同时核对人名、机构、数字、政策和领导已确认风格。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

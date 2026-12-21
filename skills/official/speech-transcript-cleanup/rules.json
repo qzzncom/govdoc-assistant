@@ -1,0 +1,68 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "speech-transcript-cleanup-01",
+      "title": "建立原话对照",
+      "instruction": "建立原话、表达意图和整理稿的对照，使关键改写可回溯。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "speech-transcript-cleanup-02",
+      "title": "先结构后语言",
+      "instruction": "先处理跨层穿插、重复和顺序错位，再修正句子。",
+      "stages": [
+        "draft"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "speech-transcript-cleanup-03",
+      "title": "保留有作用的口语特征",
+      "instruction": "保留承载情绪、节奏、幽默或个人风格的表达，只压缩无意义口头禅。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 75
+    },
+    {
+      "id": "speech-transcript-cleanup-04",
+      "title": "断裂信息不臆补",
+      "instruction": "发现前后缺项或意思中断时先回听、查背景或标待确认，不凭常识补观点。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "speech-transcript-cleanup-05",
+      "title": "专名事实逐项核对",
+      "instruction": "数字、日期、人名、地名、机构和政策词逐项核验，通顺不等于听辨正确。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "speech-transcript-cleanup-06",
+      "title": "交付疑点和改动摘要",
+      "instruction": "正文之外同时交付未决疑点、重要改动和需讲话者确认的表述。",
+      "stages": [
+        "review"
+      ],
+      "priority": 85,
+      "required": true
+    }
+  ]
+}

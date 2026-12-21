@@ -1,0 +1,2 @@
+{"id":"decision-localization-drafting-1","input":{"source":"上级文件五章","draft":"原样复制五章，无本地数据"},"expected":["识别照搬","要求本地差距对象和路径"]}
+{"id":"decision-localization-drafting-2","input":{"target":"所有地区同期达到同一指标","evidence":"基线差异大"},"expected":["指出一刀切","基于基线和资源调整"]}

@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.work-briefing-drafting",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:344e0e00096300db7694a2c3834e4465975923c08faefd9069d10afc121ee69e",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:76e7e2a9c9a5d44a2006aa73f81b85c21f48ef7d9c1b7b50404d27b8c72f74af",
+    "marketplace.json": "sha256:c13fb06c680e12816d587344423e2411974bbc7ac30d0a01f4696b1049bbae38",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:0d7c0ad55c77955d37896bdf75ae9e94cce0345965c0274023e127a4355485a6",
+    "SKILL.md": "sha256:aeff28063d0c9cf156d130ade4ed497fd463c80e9b76a215c2b17bda81ee1ebf"
+  }
+}

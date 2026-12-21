@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.issue-to-action-plan",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:f6469698d1590699c1b0c0a9537eb2897fc626ccff5b0bc7ee7e460a3d376b1e",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:9b643c191cb2d91c55576961b1a7e6285379465428e006cbdd6e3f919542a2b8",
+    "marketplace.json": "sha256:b98369d3e9c25d51e89cdc5e3cb435dd05358c68f2a2b6099529b541d569851f",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:d29444806f5e7ffb249ad0a5d19b2fb51cf53a3a41c3199f70e45c9bb4597453",
+    "SKILL.md": "sha256:72ae6d480fdda1b9eeb60ffa72dc7e90d068166d186ed82f8709b2ead20ff1be"
+  }
+}

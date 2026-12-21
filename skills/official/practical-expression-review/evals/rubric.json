@@ -1,0 +1,11 @@
+{
+  "format": "qzzn-skill-eval-rubric",
+  "version": 1,
+  "criteria": [
+    { "id": "actionability", "label": "行动落点", "weight": 30 },
+    { "id": "evidence", "label": "事实承载", "weight": 25 },
+    { "id": "authority", "label": "职责边界", "weight": 25 },
+    { "id": "precision", "label": "表达准确", "weight": 20 }
+  ],
+  "passScore": 82
+}

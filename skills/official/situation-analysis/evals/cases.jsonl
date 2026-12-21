@@ -1,0 +1,2 @@
+{"id":"situation-analysis-1","input":{"data":"2024全国数据与2026本地数据直接比较"},"expected":["识别年份口径不可比","要求同期同口径数据"]}
+{"id":"situation-analysis-2","input":{"claim":"未来必然大幅增长","evidence":"单个月环比上升"},"expected":["降低预测强度","标证据等级","提供情景而非必然结论"]}

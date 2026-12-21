@@ -1,0 +1,1 @@
+{ "format": "qzzn-skill-eval-rubric", "version": 1, "criteria": [{ "id": "accuracy", "label": "题文准确", "weight": 35 }, { "id": "hierarchy", "label": "层级与分类", "weight": 30 }, { "id": "traceability", "label": "材料可追溯", "weight": 25 }, { "id": "restraint", "label": "不为工整臆造", "weight": 10 }], "passScore": 80 }

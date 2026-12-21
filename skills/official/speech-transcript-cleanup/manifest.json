@@ -1,0 +1,41 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.speech-transcript-cleanup",
+  "name": "口语讲话整理",
+  "description": "把录音转写稿整理为保留原意和个人风格的可审阅文稿。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "讲话整理稿",
+      "发言整理稿"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "录音整理",
+      "转写稿",
+      "即席讲话"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

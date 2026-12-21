@@ -1,0 +1,45 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.policy-consistency-review",
+  "name": "政策可行性一致性复核",
+  "description": "审核拟稿的政策边界、执行条件以及与上级、同级、历史文件和自身条款的冲突。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "意见",
+      "通知",
+      "工作方案",
+      "实施方案",
+      "请示"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "政策审核",
+      "可行性",
+      "一致性",
+      "文件冲突"
+    ],
+    "priority": 95
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "review",
+      "draft"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

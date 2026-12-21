@@ -1,0 +1,13 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    { "id": "practical-expression-review-01", "title": "主体动作结果要落地", "instruction": "逐段检查谁基于什么做什么、形成什么结果；缺少主体、动作、对象或结果时指出具体位置，不替用户臆补。", "stages": ["review"], "priority": 100, "required": true },
+    { "id": "practical-expression-review-02", "title": "抽象判断必须有承载", "instruction": "识别只有态度、形容和结论而没有事实、数据、做法或工作逻辑承载的句段，建议补依据或压缩。", "stages": ["review"], "priority": 95, "required": true },
+    { "id": "practical-expression-review-03", "title": "排比服务内容而非凑句式", "instruction": "检查同构标题和排比句是否表达不同且必要的内容；机械同义并列应合并，不能为整齐牺牲准确。", "stages": ["review"], "priority": 80, "required": false },
+    { "id": "practical-expression-review-04", "title": "语气与职责权限相符", "instruction": "对照起草身份和受文对象，检查命令、承诺、定性、表态是否超出权限或未经材料授权。", "stages": ["review"], "priority": 100, "required": true },
+    { "id": "practical-expression-review-05", "title": "段落只承担一个主要任务", "instruction": "标出背景、判断、措施、请求和工作要求混杂或重复的段落，建议按读者的判断与行动路径重排。", "stages": ["review"], "priority": 90, "required": true },
+    { "id": "practical-expression-review-06", "title": "保留必要边界和程序", "instruction": "压缩套话时保留适用范围、例外条件、程序步骤、责任边界和政策限定，避免把稳妥改成绝对。", "stages": ["review"], "priority": 100, "required": true },
+    { "id": "practical-expression-review-07", "title": "评价强度与证据匹配", "instruction": "检查显著、全面、彻底、坚决杜绝等强评价是否有足够材料支持；证据不足时降低强度或列为待核。", "stages": ["review"], "priority": 90, "required": true }
+  ]
+}

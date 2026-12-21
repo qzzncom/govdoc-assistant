@@ -1,0 +1,20 @@
+{
+  "title": "对照检查材料校核",
+  "shortDescription": "把已核实问题、根源和整改措施建立一一映射，删除旧模板和空泛表态。",
+  "categories": [
+    "公文写作",
+    "组织生活材料"
+  ],
+  "suitableFor": [
+    "授权的对照检查材料"
+  ],
+  "notFor": [
+    "编造问题与动机",
+    "替组织作纪律定性"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

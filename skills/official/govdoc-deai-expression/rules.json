@@ -1,0 +1,87 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "govdoc-deai-expression-01",
+      "title": "先冻结事实与权限保护区",
+      "instruction": "修改前标记数字、日期、领导姓名职务、政策法规、责任主体、时限、适用范围、否定和例外条件；这些内容不得被普通表达优化静默改变。",
+      "stages": ["draft", "review"],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "govdoc-deai-expression-02",
+      "title": "先诊断再决定修改深度",
+      "instruction": "先输出完整问题清单，再判断无需修改、最小修改或实质审改；没有诊断清单时不直接重写全文。",
+      "stages": ["outline", "draft", "review"],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "govdoc-deai-expression-03",
+      "title": "主旨和段落功能先于词句",
+      "instruction": "检查核心事项是否后置、背景是否挤占主体、段落是否重复承担判断表态等功能；先修结构，再处理词句。",
+      "stages": ["outline", "draft", "review"],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "govdoc-deai-expression-04",
+      "title": "空泛判断必须有事实或行动承载",
+      "instruction": "识别只有态度、意义和评价而没有事实、动作、对象或结果的句段；有材料则挂接具体信息，无材料则压缩或标待补。",
+      "stages": ["draft", "review"],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "govdoc-deai-expression-05",
+      "title": "机械整齐不能替代真实关系",
+      "instruction": "检查连续同构标题、固定三项、同义排比和层层总结是否服务真实逻辑；内容并非并列时按主次、因果、条件或步骤重新组织。",
+      "stages": ["outline", "draft", "review"],
+      "priority": 85,
+      "required": false
+    },
+    {
+      "id": "govdoc-deai-expression-06",
+      "title": "场景与起草身份决定语气",
+      "instruction": "按文种、行文方向、使用场景、起草身份和主要读者判断正式程度；不把所有公文口语化，也不让讲话稿机械文件化。",
+      "stages": ["draft", "review"],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "govdoc-deai-expression-07",
+      "title": "尊重单位金标与稳定习惯",
+      "instruction": "有经确认的单位语体时，对照称谓、篇幅、层级和稳定表达习惯；不得把未经确认的历史套话自动学习为全局风格。",
+      "stages": ["outline", "draft", "review"],
+      "priority": 80,
+      "required": false
+    },
+    {
+      "id": "govdoc-deai-expression-08",
+      "title": "单个表面命中不作结论",
+      "instruction": "单个高频词、排比句、三段式、正式语气或规范模板不能单独判为机器感；必须说明其在当前上下文造成的重复、失真、无行动落点或场景失配。",
+      "stages": ["review"],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "govdoc-deai-expression-09",
+      "title": "最小修改保持未选区域不变",
+      "instruction": "局部修改逐条给出原文、建议文本、理由和风险变化；不能唯一定位或触及保护区时只给人工编辑建议，不自动应用。",
+      "stages": ["draft", "review"],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "govdoc-deai-expression-10",
+      "title": "修改后重新核验而非自我保证",
+      "instruction": "修改完成后重新检查事实、政策、权限、格式和相邻上下文，列明风险变化；不输出AI率，不承诺通过检测器。",
+      "stages": ["review"],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}
+

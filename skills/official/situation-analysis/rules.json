@@ -1,0 +1,72 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "situation-analysis-01",
+      "title": "固定对象时间口径",
+      "instruction": "分析前明确对象、时间边界、数据口径和来源版本，不混用不可比数据。",
+      "stages": [
+        "outline",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "situation-analysis-02",
+      "title": "分层材料服务同一研判问题",
+      "instruction": "宏观、行业或区域、本单位和横向对标材料均应围绕同一核心研判组织。",
+      "stages": [
+        "outline",
+        "draft"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "situation-analysis-03",
+      "title": "同时呈现机遇与压力",
+      "instruction": "有利条件和压力挑战都要有数据、事件或政策依据，不只报喜或渲染危机。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "situation-analysis-04",
+      "title": "比较说明可比性",
+      "instruction": "横向比较说明对象、指标、周期和可比性，不挑选有利数字制造先进或落后结论。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "situation-analysis-05",
+      "title": "从研判到任务要有中间推理",
+      "instruction": "说明机会或压力如何影响目标、问题如何对应任务、任务如何解决瓶颈。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "situation-analysis-06",
+      "title": "区分事实推断待核对策",
+      "instruction": "输出时分列已证实事实、分析推断、待核问题和可选对策，不替会议作决策。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

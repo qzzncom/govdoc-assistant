@@ -1,0 +1,21 @@
+{
+  "title": "公文实质审改压缩",
+  "shortDescription": "从主旨、层次、证据和执行性审改初稿，删重复而不删必要边界。",
+  "categories": [
+    "公文写作",
+    "文稿审改"
+  ],
+  "suitableFor": [
+    "初稿实质审改",
+    "超长文稿压缩"
+  ],
+  "notFor": [
+    "编造新事实",
+    "无授权新增政策承诺"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

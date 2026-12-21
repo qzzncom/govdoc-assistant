@@ -1,0 +1,2 @@
+{"id":"policy-consistency-review-1","input":{"draft":"要求平行机关执行，无会签"},"expected":["指出横向职权风险","列建议会签对象","不代作决定"]}
+{"id":"policy-consistency-review-2","input":{"documents":"新旧文件对同事要求相反"},"expected":["列版本与冲突条款","要求明确废止替代或适用范围"]}

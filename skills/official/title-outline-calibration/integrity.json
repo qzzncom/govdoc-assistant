@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.title-outline-calibration",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:43fd631146c9d8539d2fe6022cb00675f2151693376a2af40f054c018ac197fd",
+    "evals/rubric.json": "sha256:a11b6913c62bdf359ea1264393f5401d4939b8c6ec96ea0012e184e405772ab5",
+    "learning.json": "sha256:940dd6a4c891c1570f6ae8a3aaee24abdad0b30c72ff8656e8ca30885fec0a5f",
+    "manifest.json": "sha256:3e4373ee04b8efcd91877deddd92e6261e994b8cba99b0a1231fe22b0ecb4b12",
+    "marketplace.json": "sha256:523ad621753cfc54820b1c12a1917e339f49bfda2bd841d2fd2bbe25c3aea9de",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:cf0e542a824bec0a77ae5a4d3e3e03ef105f5450b1e72e4efffe3ccadba88d65",
+    "SKILL.md": "sha256:9b01528eb8e85d547a4a0cd477e118b93a037c17f68c59bc57cdf3e647cffaba"
+  }
+}

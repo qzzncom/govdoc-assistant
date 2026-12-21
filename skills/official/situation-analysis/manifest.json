@@ -1,0 +1,44 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.situation-analysis",
+  "name": "形势研判与问题分析",
+  "description": "将宏观、行业、本地和横向对标材料整理为有证据等级的趋势、差距和任务判断。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "形势报告",
+      "工作会议讲话稿",
+      "决策分析"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "形势研判",
+      "问题分析",
+      "趋势",
+      "横向对标"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "review",
+      "draft"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "format": "qzzn-skill", "schemaVersion": 2, "version": 2, "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.meeting-minutes-actions", "name": "会议纪要定事项",
+  "description": "把会议记录整理为可核对、可执行、可督办的议定事项，区分讨论意见与最终决定。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": { "mode": "auto", "docTypes": ["纪要", "会议纪要"], "scenarios": ["会议议定", "内部部署"], "topicKeywords": ["会议", "议题", "议定事项", "督办"], "priority": 90 },
+  "runtime": { "instructionsFile": "SKILL.md", "rulesFile": "rules.json", "stages": ["outline", "draft", "review"] },
+  "privacy": { "mayExportRawDocuments": false, "containsOrganizationProfile": false, "containsOriginalExamples": false, "privacyTermsIncluded": false },
+  "compatibility": { "minimumAppVersion": "0.14.0" }
+}

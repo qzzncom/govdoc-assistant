@@ -1,0 +1,20 @@
+{
+  "title": "干部考察材料整理",
+  "shortDescription": "依据授权的考察事实和核查结论，形成证据强度与评价强度匹配的人事材料。",
+  "categories": [
+    "公文写作",
+    "人事材料"
+  ],
+  "suitableFor": [
+    "授权的考察材料整理"
+  ],
+  "notFor": [
+    "自动任免建议",
+    "将传闻写成事实"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

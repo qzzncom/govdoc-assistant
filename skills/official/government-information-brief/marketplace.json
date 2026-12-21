@@ -1,0 +1,22 @@
+{
+  "title": "政务信息短稿成文",
+  "shortDescription": "从会议、文件、基层走访和工作进展中提取单一信息点，核验后压缩成稿。",
+  "categories": [
+    "公文写作",
+    "政务信息"
+  ],
+  "suitableFor": [
+    "动态信息",
+    "经验信息",
+    "问题信息"
+  ],
+  "notFor": [
+    "宣传性长文",
+    "未审批的涉密报送"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

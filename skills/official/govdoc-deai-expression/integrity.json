@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.govdoc-deai-expression",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:7c592ed9aa4a86a32c90943f8b1ec1811972a6123feeb5d8ef805a9fe3ce98ce",
+    "evals/rubric.json": "sha256:afd229ebe9f59c13353625adbd6face1d0eea54b10a7412a1255d8b9cf2c58a1",
+    "learning.json": "sha256:41f59d3a18b38824092935f8aa7ad5b5b88019109034eb3ed1fe60b071bf51d9",
+    "manifest.json": "sha256:1dafdbbe13406a970bd9ea76257ad67a68041853a72f917aac80a0b4c297d685",
+    "marketplace.json": "sha256:7c13805567013129196746995403c7c5c37accbf901c04d86bfcc06dd9b6250a",
+    "NOTICE": "sha256:61c79ff73be4b765faec21c950a7c53013de35e6d7f19236b575de0d15f4dfe1",
+    "rules.json": "sha256:6bbd40e29736785d5d13145fb4298debe0a92c4cbb64f3082ce5f6b8d0fd4adf",
+    "SKILL.md": "sha256:34f9d8f11e4b0077596f2c146133ca803f32f305d0505c5e3258b8dadac16a3b"
+  }
+}

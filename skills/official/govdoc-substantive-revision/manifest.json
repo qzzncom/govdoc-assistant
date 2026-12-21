@@ -1,0 +1,47 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.govdoc-substantive-revision",
+  "name": "公文实质审改压缩",
+  "description": "从主旨、层次、证据和执行性审改初稿，删重复而不删必要边界。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "通知",
+      "报告",
+      "意见",
+      "方案",
+      "讲话稿",
+      "汇报材料"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "审改",
+      "压缩",
+      "精简",
+      "改稿"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

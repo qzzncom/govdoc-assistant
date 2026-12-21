@@ -1,0 +1,2 @@
+{"id":"decision-research-report-1","input":{"sample":"两个访谈个案","claim":"全县普遍存在"},"expected":["指出外推过度","降低结论强度","建议补证"]}
+{"id":"decision-research-report-2","input":{"report":"问题与建议无对应"},"expected":["建立问题原因建议映射","不新增无依据对策"]}

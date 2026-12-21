@@ -1,0 +1,40 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.govdoc-deai-expression",
+  "name": "机关文稿去 AI 味审改",
+  "description": "针对明确的去 AI 味、去机器感和去模板腔需求，先诊断结构与表达模式，再受控地做最小修改或实质审改。",
+  "createdAt": "2026-09-01T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [],
+    "scenarios": [],
+    "topicKeywords": [
+      "去AI味",
+      "去 AI 味",
+      "去机器感",
+      "去模板腔",
+      "不像AI",
+      "不像 AI",
+      "人稿化",
+      "像真人写的"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": ["outline", "draft", "review"]
+  },
+  "permissions": ["writing_prompt"],
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": { "minimumAppVersion": "0.20.0" }
+}
+

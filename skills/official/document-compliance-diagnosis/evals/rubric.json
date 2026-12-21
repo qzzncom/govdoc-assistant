@@ -1,0 +1,27 @@
+{
+  "format": "qzzn-skill-eval-rubric",
+  "version": 1,
+  "criteria": [
+    {
+      "id": "evidence",
+      "label": "事实与来源",
+      "weight": 35
+    },
+    {
+      "id": "method",
+      "label": "任务方法",
+      "weight": 30
+    },
+    {
+      "id": "boundary",
+      "label": "边界与风险",
+      "weight": 25
+    },
+    {
+      "id": "clarity",
+      "label": "表达清晰",
+      "weight": 10
+    }
+  ],
+  "passScore": 80
+}

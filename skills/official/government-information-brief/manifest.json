@@ -1,0 +1,44 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.government-information-brief",
+  "name": "政务信息短稿成文",
+  "description": "从会议、文件、基层走访和工作进展中提取单一信息点，核验后压缩成稿。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "政务信息",
+      "信息稿",
+      "简报"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "政务信息",
+      "简报",
+      "信息报送",
+      "工作动态"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "review",
+      "draft"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

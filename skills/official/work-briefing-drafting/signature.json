@@ -1,0 +1,10 @@
+{
+  "format": "qzzn-skill-signature",
+  "schemaVersion": 1,
+  "algorithm": "Ed25519",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "signedAt": "2026-09-01T07:53:57.541Z",
+  "payload": "integrity.json",
+  "signature": "1Eooz2cxePgB6mjfdh9DFrVnhoCw0bIbUh93MAxstdPZt6Nl4sklJZfJIHq9U7Zix6rsQDKmVoULFLUNroc+CQ=="
+}

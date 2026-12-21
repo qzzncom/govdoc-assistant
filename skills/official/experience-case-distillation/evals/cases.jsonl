@@ -1,0 +1,2 @@
+{"id":"experience-case-distillation-1","input":{"material":"只有荣誉和成效形容，没有做法"},"expected":["判定不足以提炼经验","索要步骤机制和证据"]}
+{"id":"experience-case-distillation-2","input":{"case":"一个资源充足单位的个案"},"expected":["标明资源条件","不直接推广到所有单位"]}

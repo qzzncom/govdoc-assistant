@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.speech-transcript-cleanup",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:6ca2edb8e71f9211b234be45c7a05c5f90c580cdfed53291c0a61f7979e0fea3",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:8f10f568ac2bb2327026eea9936c210c6b0b7eb88b632281510b675c0272f39b",
+    "marketplace.json": "sha256:6ae784e9e46800c95a0620bcde294f9c7597b6ce0006912abece134db1e0ee1c",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:fbbea8716aaf9e2e05d139bfe4e0fec30dcec27a89729ccb9e18a3b6f92e38f3",
+    "SKILL.md": "sha256:80338c79facf2d072afe7d5d7a0351f51e432c33a77ba871c387eda67a6ab405"
+  }
+}

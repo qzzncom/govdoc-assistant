@@ -1,0 +1,72 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "self-examination-review-01",
+      "title": "以当前主题和通知为准",
+      "instruction": "先确认本次会议主题、对象和规定结构，不将旧年度维度和表述直接复用。",
+      "stages": [
+        "outline",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "self-examination-review-02",
+      "title": "问题必须有可观察表现",
+      "instruction": "每个问题写清本人或本班子做了什么或未做到什么，抽象判断无事实则标证据不足。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "self-examination-review-03",
+      "title": "问题根源整改一一映射",
+      "instruction": "建立问题、原因或根源、整改动作、责任范围和时限映射，删除无对应的泛化口号。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "self-examination-review-04",
+      "title": "根源不推测动机不推卸责任",
+      "instruction": "根源分析回到可证实的认识、责任、制度执行、能力和作风，不推测动机或将问题转给他人。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "self-examination-review-05",
+      "title": "事实材料注来源和核实状态",
+      "instruction": "征求意见、谈心谈话、巡视审计和考核材料必须注明来源及核实状态，不可核内容不入定稿。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "self-examination-review-06",
+      "title": "整改是真实可承诺动作",
+      "instruction": "整改措施写动作、责任范围、可观察结果和时限，不用加强学习等无落点表态。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

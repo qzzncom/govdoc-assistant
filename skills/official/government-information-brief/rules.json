@@ -1,0 +1,69 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "government-information-brief-01",
+      "title": "先判断信息价值",
+      "instruction": "先回答这件事对报送对象新增了什么判断或行动价值，无新信息不强行成稿。",
+      "stages": [
+        "outline",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "government-information-brief-02",
+      "title": "会议本身不是信息点",
+      "instruction": "从会议或活动中提取新措施、变化、问题、趋势或可复用做法，不以召开会议作为核心。",
+      "stages": [
+        "outline",
+        "draft"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "government-information-brief-03",
+      "title": "核心事实和结果前置",
+      "instruction": "开头优先交代主体、新变化和结果，背景只保留解释信息价值的部分。",
+      "stages": [
+        "draft"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "government-information-brief-04",
+      "title": "数据和因果有出处",
+      "instruction": "数字、时间、主体、范围和因果关系均要有出处，不可核验内容删除或标待核。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "government-information-brief-05",
+      "title": "用动作和结果替代自我评价",
+      "instruction": "用具体行动、比较和结果替代‘高度重视、成效显著’等无证据形容。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 85
+    },
+    {
+      "id": "government-information-brief-06",
+      "title": "报送前输出四项状态",
+      "instruction": "成稿后列明事实核验、政策核验、时效窗口和公开范围状态，供人工决定报送。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "format": "qzzn-skill-rules", "version": 1,
+  "rules": [
+    { "id": "ws-01", "title": "锁定周期与对象", "instruction": "开篇前先确认总结周期、对象范围、用途和读者，不将其他时期或其他主体的成绩混入。", "stages": ["outline", "review"], "priority": 100, "required": true, "docTypes": ["工作总结", "情况汇报", "汇报材料", "经验材料"] },
+    { "id": "ws-02", "title": "结论可追溯", "instruction": "事实、数字、案例和结论必须来自可核验材料；无证据的成效程度和创新性判断改为待核实。", "stages": ["outline", "draft", "review"], "priority": 100, "required": true },
+    { "id": "ws-03", "title": "多角度梳理后再取舍", "instruction": "至少按时间、事件、重点大事和创新亮点四个维度复盘材料，再决定正文取舍。", "stages": ["outline"], "priority": 85 },
+    { "id": "ws-04", "title": "先形成情况总揽", "instruction": "先用一到两句概括全局态势和核心判断，再展开分项，不从零散材料直接堆写。", "stages": ["outline", "draft"], "priority": 90, "required": true },
+    { "id": "ws-05", "title": "选定一个主要提炼轴", "instruction": "根据全面总结、专题总结或问题导向材料，选择职能、思路、特色、措施或问题之一作为主轴，不把多种维度机械并列。", "stages": ["outline", "review"], "priority": 90, "required": true },
+    { "id": "ws-06", "title": "过程型总结才优先用时序", "instruction": "只在工作过程本身是主要信息时以时间排列；否则改用重点和规律组织，避免月份流水账。", "stages": ["outline", "draft", "review"], "priority": 80 },
+    { "id": "ws-07", "title": "成绩同时解释做法和效果", "instruction": "核心成绩不只列结果，要根据材料说明做了什么、为何这样做、产生何种效果以及哪些经验可复用。", "stages": ["draft", "review"], "priority": 90, "required": true },
+    { "id": "ws-08", "title": "问题与原因对应", "instruction": "每项重要问题至少说明其表现和可验证的原因或教训，不只报喜，也不只罗列问题。", "stages": ["draft", "review"], "priority": 90, "required": true },
+    { "id": "ws-09", "title": "数据与案例相互印证", "instruction": "数据应用来比较、解释或支撑案例；删除没有口径、时点或关联结论的数字堆叠。", "stages": ["draft", "review"], "priority": 90, "required": true },
+    { "id": "ws-10", "title": "拒绝旧模板换数字", "instruction": "从当期任务、外部条件和本单位实际中提炼结论，不将上期模板仅替换数字后复用。", "stages": ["draft", "review"], "priority": 85, "required": true }
+  ]
+}

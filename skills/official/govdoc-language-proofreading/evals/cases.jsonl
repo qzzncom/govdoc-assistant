@@ -1,0 +1,2 @@
+{"id":"govdoc-language-proofreading-1","input":{"text":"通过本次检查，使工作得到提升。"},"expected":["识别主语残缺","给最小修改及理由"]}
+{"id":"govdoc-language-proofreading-2","input":{"text":"截止目前完成约80%左右"},"expected":["识别时点和约数重复","不臆改完成比例"]}

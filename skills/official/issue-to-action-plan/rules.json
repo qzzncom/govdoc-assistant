@@ -1,0 +1,71 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "issue-to-action-plan-01",
+      "title": "问题先可观察",
+      "instruction": "将问题写成具体现象、对象、范围和影响，不用‘形势严峻、问题突出’代替。",
+      "stages": [
+        "outline",
+        "draft"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "issue-to-action-plan-02",
+      "title": "措施对应原因层级",
+      "instruction": "区分表层症状、直接原因和制度、能力或资源根因，措施明确对应至少一层。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "issue-to-action-plan-03",
+      "title": "先止损再根治",
+      "instruction": "正在发生的问题先设计止损和稳定动作，再安排中长期机制改进。",
+      "stages": [
+        "outline",
+        "draft"
+      ],
+      "priority": 85
+    },
+    {
+      "id": "issue-to-action-plan-04",
+      "title": "每条至少有动作对象责任结果",
+      "instruction": "每条措施写明动作、对象、责任主体和完成或检查条件，不只写加强、完善、推进。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "issue-to-action-plan-05",
+      "title": "跨部门任务有协同机制",
+      "instruction": "跨部门问题明确牵头、配合、信息共享和争议处理，不以‘加强领导’代替分工。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "issue-to-action-plan-06",
+      "title": "可行性和合法性先于力度",
+      "instruction": "检查资金、人员、权限、技术、时间和政策冲突，不用强硬措辞包装不可行措施。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

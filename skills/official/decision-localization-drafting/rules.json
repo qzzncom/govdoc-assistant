@@ -1,0 +1,72 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "decision-localization-drafting-01",
+      "title": "先确认授权与文件层级",
+      "instruction": "判断是宏观部署、指导意见还是具体事务安排，核对发文权限和审议链。",
+      "stages": [
+        "outline",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "decision-localization-drafting-02",
+      "title": "区分目标任务措施步骤保障",
+      "instruction": "先将做什么与怎么做分开，不让目标、任务、措施、步骤和保障相互冒充。",
+      "stages": [
+        "outline",
+        "draft"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "decision-localization-drafting-03",
+      "title": "必须补足本地实际",
+      "instruction": "用本地问题、对象、条件、差距和路径重新组织，不照搬上级章节和句子。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "decision-localization-drafting-04",
+      "title": "目标基于基线与资源",
+      "instruction": "目标和期限要有基线、资源和执行对象差异的支撑，不对条件不同对象一刀切。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "decision-localization-drafting-05",
+      "title": "任务具备责任资源时限监督",
+      "instruction": "重要任务逐项检查责任、资源、时间节点、监督和反馈纠偏路径。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "decision-localization-drafting-06",
+      "title": "创新不越过政策与审批",
+      "instruction": "创新措施先检查合法性、风险和可复制条件，试验性做法设试点与评估。",
+      "stages": [
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

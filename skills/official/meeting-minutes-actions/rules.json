@@ -1,0 +1,15 @@
+{
+  "format": "qzzn-skill-rules", "version": 1,
+  "rules": [
+    { "id": "mm-01", "title": "以最终共识和决定为中心", "instruction": "纪要围绕会议要解决的问题和最终形成的共识或决定组织，不按发言顺序复述。", "stages": ["outline", "draft", "review"], "priority": 100, "required": true, "docTypes": ["纪要", "会议纪要"] },
+    { "id": "mm-02", "title": "元数据与名单可核对", "instruction": "会议时间、地点、主持人、参会与列席名单、议题和结论性意见必须对照签到表或权威记录核对。", "stages": ["draft", "review"], "priority": 95, "required": true },
+    { "id": "mm-03", "title": "讨论意见不升级为决议", "instruction": "原始记录保留赞成、反对、保留和统一意见；发布纪要只把最终批准的意见表述为决定。", "stages": ["draft", "review"], "priority": 100, "required": true },
+    { "id": "mm-04", "title": "按议题选择布局", "instruction": "单议题会议按中心内容、讨论重点、结果和事项概括；多议题会议按议题分条，不将多项决定揉成一段。", "stages": ["outline", "draft", "review"], "priority": 90, "required": true },
+    { "id": "mm-05", "title": "区分会议认识、决定和要求", "instruction": "会议认识或精神、会议明确或决定的成果、会议要求或强调的任务应分层表述，不相互串位。", "stages": ["outline", "draft", "review"], "priority": 85 },
+    { "id": "mm-06", "title": "议定事项补齐执行字段", "instruction": "每个决定事项单独写明动作，并尽量根据会议结论补齐责任主体、时限、资源或金额、反馈或验收条件。", "stages": ["draft", "review"], "priority": 100, "required": true },
+    { "id": "mm-07", "title": "缺项标待确认而不臆补", "instruction": "责任人、时限、金额、政策名称或专有名词缺失、含混或矛盾时，明示标记待确认并回问，不臆自补全。", "stages": ["draft", "review"], "priority": 100, "required": true },
+    { "id": "mm-08", "title": "未通过议题不写成已定", "instruction": "为每个议题标明通过、未通过、暂缓或待核实状态；只有确认通过的事项进入正式议定部分。", "stages": ["draft", "review"], "priority": 100, "required": true },
+    { "id": "mm-09", "title": "纪要加工不改变原意", "instruction": "材料加工只做澄清、压缩、归类和已确认语义的补足；含混或矛盾处回问，不替会议推断。", "stages": ["draft", "review"], "priority": 95, "required": true },
+    { "id": "mm-10", "title": "审批分发督办归档闭环", "instruction": "初稿应征求汇报部门、涉及部门和必要专业部门意见，经有权领导审批并确认分发范围后，再转督办并保存最终版。", "stages": ["review"], "priority": 90, "required": true }
+  ]
+}

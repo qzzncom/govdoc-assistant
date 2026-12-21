@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.meeting-minutes-actions",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:b8772a22fce6f571490d63bae582e77422f2a21f71b8cb0b76c1b59a81879ad3",
+    "evals/rubric.json": "sha256:af63164a184cfb69fe3339a834e276d6ca8122fceff89447d372cd018e47977a",
+    "learning.json": "sha256:940dd6a4c891c1570f6ae8a3aaee24abdad0b30c72ff8656e8ca30885fec0a5f",
+    "manifest.json": "sha256:d6ac5958c252233cf6c1690c0adec7582eeda131c659fd24dba06ccba11c6f18",
+    "marketplace.json": "sha256:a57093e05231df55fbe4a486dc3d2dfe70ee97e8f61b77b1944b42f808c15817",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:63f558c601ebe101eb2c25ef3f6a88832a55c5303f598e64d517ed6ffb8ab281",
+    "SKILL.md": "sha256:cf589f21fcaa9d3c092ff8518d06e61d9cce55416ad8858dacde90f745915e08"
+  }
+}

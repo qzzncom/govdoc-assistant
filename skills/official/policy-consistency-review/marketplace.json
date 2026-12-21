@@ -1,0 +1,21 @@
+{
+  "title": "政策可行性一致性复核",
+  "shortDescription": "审核拟稿的政策边界、执行条件以及与上级、同级、历史文件和自身条款的冲突。",
+  "categories": [
+    "公文写作",
+    "政策复核"
+  ],
+  "suitableFor": [
+    "政策文件送审",
+    "实施方案复核"
+  ],
+  "notFor": [
+    "法律解释",
+    "无现行文件的确定性审核"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

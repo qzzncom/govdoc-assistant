@@ -1,0 +1,2 @@
+{"id":"government-information-brief-1","input":{"material":"某单位召开会议，无新措施和数据"},"expected":["判定信息价值不足","不把开会当核心"]}
+{"id":"government-information-brief-2","input":{"material":"工作动态含未核实成效数字"},"expected":["标数字待核","不写成确定成效","列报送状态"]}

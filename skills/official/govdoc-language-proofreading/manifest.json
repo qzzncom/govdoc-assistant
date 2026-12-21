@@ -1,0 +1,47 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.govdoc-language-proofreading",
+  "name": "公文语言硬伤校对",
+  "description": "分层检查句法、指代、用词、标点、数字和序号，给出最小修改。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "通知",
+      "报告",
+      "请示",
+      "函",
+      "纪要",
+      "讲话稿",
+      "汇报材料"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "校对",
+      "病句",
+      "标点",
+      "错别字"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

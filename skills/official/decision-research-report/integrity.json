@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.decision-research-report",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:8bcfa2536f92f084d3dd0edb80cde7a4e869260904b230a19d3e57fb6560fff1",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:d83fff8e6e5f709ab24a1080dcb69422ec31ab6fe40a3418e355e4de6f1223a1",
+    "marketplace.json": "sha256:b3b71253e8028f346d9b3189a15e7efe54b26cf6a5e4eef5464611576516b50f",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:bee95d9c7621e806581ae56fbf017507d12545562099251149eb9a33b11143ea",
+    "SKILL.md": "sha256:e11badfb14e70000e734244ea3137156cd9e07025f3d9836fedc31ce08951edb"
+  }
+}

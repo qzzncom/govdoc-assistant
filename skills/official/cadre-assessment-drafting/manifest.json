@@ -1,0 +1,41 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.cadre-assessment-drafting",
+  "name": "干部考察材料整理",
+  "description": "依据授权的考察事实和核查结论，形成证据强度与评价强度匹配的人事材料。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "干部考察材料"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "干部考察",
+      "人事材料",
+      "德能勤绩廉"
+    ],
+    "priority": 95
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "review",
+      "draft"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

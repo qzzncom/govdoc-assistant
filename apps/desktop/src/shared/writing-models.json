@@ -1,0 +1,12 @@
+{
+  "deepseek": {
+    "name": "DeepSeek V4.1 Flash",
+    "id": "deepseek-flash",
+    "aliases": ["deepseek-v4.1-flash", "deepseek-v4-flash"]
+  },
+  "aliyun": {
+    "name": "Qwen4-Max",
+    "id": "qwen4-max",
+    "aliases": []
+  }
+}

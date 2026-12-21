@@ -1,0 +1,49 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.document-compliance-diagnosis",
+  "name": "文种行文合规诊断",
+  "description": "送审前检查文种、行文方向、发文权限、主送抄送、标题要素和办理动作。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "通知",
+      "请示",
+      "报告",
+      "函",
+      "批复",
+      "通报",
+      "意见",
+      "纪要"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "文种选择",
+      "行文关系",
+      "主送",
+      "抄送"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "review",
+      "draft"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

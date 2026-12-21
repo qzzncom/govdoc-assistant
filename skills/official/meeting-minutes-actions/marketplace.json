@@ -1,0 +1,6 @@
+{
+  "title": "会议纪要定事项", "shortDescription": "区分“讨论过”与“已决定”，把会议结论整理成可督办的任务。",
+  "longDescription": "适用于将专题会、班子会等记录整理成纪要。Skill 会按议题分清讨论意见、共识、决定和要求，并检查动作、责任、时限、资源与反馈闭环。不清楚的信息只标待确认，不替会议作决定。",
+  "categories": ["公文写作", "会议纪要", "督办闭环"], "suitableFor": ["专题会议纪要", "多议题会议纪要", "议定事项清单"], "notFor": ["逐字稿", "未经授权的决策补写"],
+  "publisher": "求知指南", "certification": "QZZN 试点", "releaseVersion": "1.0.0", "updatedAt": "2026-08-27T00:00:00.000Z", "language": "zh-CN"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "决策部署本地化起草",
+  "shortDescription": "将已确认决策或上级文件转成符合本地实际的目标、任务、措施和实施步骤。",
+  "categories": [
+    "公文写作",
+    "决策落地"
+  ],
+  "suitableFor": [
+    "贯彻上级文件",
+    "决策部署成文"
+  ],
+  "notFor": [
+    "未授权政策决策",
+    "简单照抄上级文件"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

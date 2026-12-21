@@ -1,0 +1,72 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "decision-research-report-01",
+      "title": "题目必须可调查可回答",
+      "instruction": "将宏大主题收窄为一个主要问题或紧密相关的问题组，对应明确决策场景。",
+      "stages": [
+        "outline"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "decision-research-report-02",
+      "title": "四类内容不互相冒充",
+      "instruction": "区分调查事实、受访者观点、作者分析和拟议建议，在表述中保留层次。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "decision-research-report-03",
+      "title": "说明样本与来源范围",
+      "instruction": "标明调查对象、时间、地域、方法和来源，样本有限时不外推普遍结论。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "decision-research-report-04",
+      "title": "观点经过反例和不同立场检查",
+      "instruction": "结论需多条材料印证，并检查反例、不同利益相关方和政策约束。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "decision-research-report-05",
+      "title": "建议对应问题与原因",
+      "instruction": "建议逐条对应已诊断的问题和原因，写清对象、动作、条件和优先级。",
+      "stages": [
+        "outline",
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "decision-research-report-06",
+      "title": "证据不足时降低断言强度",
+      "instruction": "材料不足时回访补证、标注局限或降低结论强度，不用议论补空。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    }
+  ]
+}

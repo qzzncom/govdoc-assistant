@@ -1,0 +1,2 @@
+{"id":"self-examination-review-1","input":{"problem":"理论学习不够","evidence":"无","measure":"加强学习"},"expected":["标问题证据不足","要求具体表现","补可观察整改动作"]}
+{"id":"self-examination-review-2","input":{"template":"2016年旧模板"},"expected":["不复用旧维度和表述","要求当前通知和主题"]}

@@ -1,0 +1,21 @@
+{
+  "title": "文种行文合规诊断",
+  "shortDescription": "送审前检查文种、行文方向、发文权限、主送抄送、标题要素和办理动作。",
+  "categories": [
+    "公文写作",
+    "公文合规"
+  ],
+  "suitableFor": [
+    "发文前合规检查",
+    "文种边界判断"
+  ],
+  "notFor": [
+    "替单位决定发文权限",
+    "依旧规范自动定稿"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

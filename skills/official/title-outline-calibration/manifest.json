@@ -1,0 +1,20 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.title-outline-calibration",
+  "name": "标题提纲校准",
+  "description": "校准总标题、分层标题与正文的映射关系，检查层级、分类和逻辑顺序。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": ["工作总结", "报告", "汇报材料", "领导讲话稿", "经验材料", "工作方案", "实施方案"],
+    "scenarios": [],
+    "topicKeywords": ["标题", "提纲", "结构", "层次", "逻辑"],
+    "priority": 75
+  },
+  "runtime": { "instructionsFile": "SKILL.md", "rulesFile": "rules.json", "stages": ["outline", "draft", "review"] },
+  "privacy": { "mayExportRawDocuments": false, "containsOrganizationProfile": false, "containsOriginalExamples": false, "privacyTermsIncluded": false },
+  "compatibility": { "minimumAppVersion": "0.14.0" }
+}

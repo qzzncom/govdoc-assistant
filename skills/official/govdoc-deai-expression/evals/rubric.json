@@ -1,0 +1,13 @@
+{
+  "format": "qzzn-skill-eval-rubric",
+  "version": 1,
+  "criteria": [
+    { "id": "fact_safety", "label": "事实与权限安全", "weight": 30 },
+    { "id": "diagnosis", "label": "问题定位与解释", "weight": 25 },
+    { "id": "venue_fit", "label": "文种场景适配", "weight": 20 },
+    { "id": "edit_locality", "label": "修改范围可控", "weight": 15 },
+    { "id": "false_positive", "label": "白名单与误报控制", "weight": 10 }
+  ],
+  "passScore": 85
+}
+

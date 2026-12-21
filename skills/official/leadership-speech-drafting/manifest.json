@@ -1,0 +1,44 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.leadership-speech-drafting",
+  "name": "领导讲话场景起草",
+  "description": "根据讲话者身份、会议位置、听众和目的选择结构、语气和行动重点。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "领导讲话稿",
+      "讲话稿",
+      "发言材料",
+      "致辞"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "领导讲话",
+      "部署讲话",
+      "会议发言"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "draft",
+      "review"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}

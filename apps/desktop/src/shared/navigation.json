@@ -1,0 +1,18 @@
+[
+  {"group":"写作工作台","items":[
+    {"id":"home","label":"首页","short":"首页"},
+    {"id":"assignment","label":"智能交办","short":"交办"},
+    {"id":"new","label":"填表写公文","short":"新建"},
+    {"id":"workspace","label":"文稿工作区","short":"文稿"}]},
+  {"group":"资料与审稿","items":[
+    {"id":"meetings","label":"会议整理","short":"会议"},
+    {"id":"knowledge","label":"知识库","short":"资料"},
+    {"id":"review","label":"审稿与会审","short":"会审"},
+    {"id":"learning","label":"技能中心","short":"技能"}]},
+  {"group":"设置与帮助","items":[
+    {"id":"organization","label":"单位信息","short":"单位"},
+    {"id":"capabilities","label":"文件处理工具","short":"工具"},
+    {"id":"privacy","label":"隐私保护","short":"隐私"},
+    {"id":"settings","label":"模型与设置","short":"设置"},
+    {"id":"help","label":"帮助","short":"帮助"}]}
+]

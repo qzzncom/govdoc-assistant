@@ -1,0 +1,22 @@
+{
+  "title": "工作汇报重点成稿",
+  "shortDescription": "围绕听汇报者的决策需要筛选重点，同时呈现成绩、问题、请求和承诺。",
+  "categories": [
+    "公文写作",
+    "工作汇报"
+  ],
+  "suitableFor": [
+    "书面汇报",
+    "限时口头汇报",
+    "工作会议表态"
+  ],
+  "notFor": [
+    "工作总结",
+    "无授权跨部门承诺"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

@@ -1,0 +1,70 @@
+{
+  "format": "qzzn-skill-rules",
+  "version": 1,
+  "rules": [
+    {
+      "id": "experience-case-distillation-01",
+      "title": "选题小而有用",
+      "instruction": "选择一个能讲清机制、回应当前问题的做法，不汇总单位全部成绩。",
+      "stages": [
+        "outline"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "experience-case-distillation-02",
+      "title": "做法与结果可追溯",
+      "instruction": "用步骤、机制、案例和数据说明做法及效果，不用创新、显著等标签代替。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 100,
+      "required": true
+    },
+    {
+      "id": "experience-case-distillation-03",
+      "title": "交代经验产生的条件",
+      "instruction": "说明背景、问题、资源、参与主体和约束，使读者知道做法为何有效。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 90,
+      "required": true
+    },
+    {
+      "id": "experience-case-distillation-04",
+      "title": "结果同时呈现成本与局限",
+      "instruction": "成绩之外说明成本、难点、未解问题和失败尝试，不隐去不利条件。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 85,
+      "required": true
+    },
+    {
+      "id": "experience-case-distillation-05",
+      "title": "推广时标明适用边界",
+      "instruction": "区分本单位已经做过的事实与其他单位可研究借鉴的做法，注明适用条件。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 95,
+      "required": true
+    },
+    {
+      "id": "experience-case-distillation-06",
+      "title": "语言有节奏但不拔高",
+      "instruction": "标题和小标题可增强记忆，但准确性、事实和条件优先于排比与口号。",
+      "stages": [
+        "draft",
+        "review"
+      ],
+      "priority": 70
+    }
+  ]
+}

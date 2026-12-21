@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.government-information-brief",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:ca6294bc458396b8eba0b251adddb3688ade6d58badc2ff2e9c83a18edc96bb3",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:fc96485b7aeb1ce4840f860bdb5765ab562721e48e2175c2fab666e737a41d1a",
+    "marketplace.json": "sha256:173a2364cfd425906a635bcd100656512f933fee5b0feb2010c58223e6c405ee",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:501fdf1c1dd873b61a80db1aa6414ca7126212009455cf8747ae7baf3947fcd0",
+    "SKILL.md": "sha256:9f5b17d875df8e1868a78a1ef344a7cac5aea151b4bed9901a4292bab0ac69c7"
+  }
+}

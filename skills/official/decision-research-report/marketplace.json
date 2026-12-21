@@ -1,0 +1,21 @@
+{
+  "title": "调研材料决策成稿",
+  "shortDescription": "将调查、访谈和数据整理为问题明确、证据可追溯、建议可执行的调研稿。",
+  "categories": [
+    "公文写作",
+    "调研报告"
+  ],
+  "suitableFor": [
+    "专题调研",
+    "决策参考"
+  ],
+  "notFor": [
+    "无调查材料的伪调研",
+    "把建议写成已批准政策"
+  ],
+  "publisher": "求知指南",
+  "certification": "QZZN 试点",
+  "releaseVersion": "1.0.0",
+  "updatedAt": "2026-08-27T00:00:00.000Z",
+  "language": "zh-CN"
+}

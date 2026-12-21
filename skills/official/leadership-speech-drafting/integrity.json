@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.leadership-speech-drafting",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:3e8e9346345c2ed9c7f540ff10aa0a4b46944c4461d58623ff09c488a977bf7d",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:369424e7449225e681d15021107d425f53eb3d59a9f5a931291bbfd5b81e7c93",
+    "marketplace.json": "sha256:50cb5b8e0ac13af06a01226fe0dd6c9ddf0c290839be175ffb105fd7267b4a1f",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:2864652b4ee310e4d400f266848376a70e796c01c2432d6482e97526f8fa4dd8",
+    "SKILL.md": "sha256:e6e1ea6060c4f605759c383cb30263f53a3c267f26f92b6080174c9b08d94761"
+  }
+}

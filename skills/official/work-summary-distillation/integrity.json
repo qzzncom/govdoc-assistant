@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.work-summary-distillation",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:7d5344457b4b5767a8bbe913430056d6c6326ee678ed945feebcb28c064918ef",
+    "evals/rubric.json": "sha256:f253312d0aea62a172976d8ff0589cdd8666cad5e3ab5dbadb4159e0d67a93fc",
+    "learning.json": "sha256:940dd6a4c891c1570f6ae8a3aaee24abdad0b30c72ff8656e8ca30885fec0a5f",
+    "manifest.json": "sha256:ae4cc606a1f3cf0017ea0425af4979bd93298d5b4d4eb8a6f7566a036ed5a3e8",
+    "marketplace.json": "sha256:b9b9ba4b15dc1f9986b7bb6cf0fcb4464209b40d5acd3e7c6c75548a8ade369a",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:87ce48338740a08020b84af9d1f495de4817f03710468fd2dbba4dd99c34d16e",
+    "SKILL.md": "sha256:c595ae89b8dfc5a5d1303cbdbfd6cec91ed7e9d501c354683a42433c046c8bd6"
+  }
+}

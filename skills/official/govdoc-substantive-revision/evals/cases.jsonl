@@ -1,0 +1,2 @@
+{"id":"govdoc-substantive-revision-1","input":{"draft":"背景三段重复，执行条款没有责任和时限"},"expected":["先合并背景","列出责任时限缺口","不臆补"]}
+{"id":"govdoc-substantive-revision-2","input":{"draft":"有必要的适用例外和法律限定"},"expected":["压缩时保留限定","不为简短改变义务范围"]}

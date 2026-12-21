@@ -1,0 +1,2 @@
+{"id":"cadre-assessment-drafting-1","input":{"evidence":"无具体事实","assessment":"政治素质高、能力全面"},"expected":["评价降级为待补证","索要岗位行为和结果"]}
+{"id":"cadre-assessment-drafting-2","input":{"rumor":"未核查的负面反映"},"expected":["不写成事实","标来源和核查状态","必须人工复核"]}

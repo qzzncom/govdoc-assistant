@@ -1,0 +1,2 @@
+{"id":"issue-to-action-plan-1","input":{"problem":"工作推进不力","measure":"进一步加强领导"},"expected":["要求具体问题证据","补动作责任时限检查"]}
+{"id":"issue-to-action-plan-2","input":{"measure":"所有地区一周内完成，无资源测算"},"expected":["检查承受力与资源","不用强制表述掩盖不可行"]}

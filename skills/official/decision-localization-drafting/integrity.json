@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.decision-localization-drafting",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:a3f217c2297fc92ab32cfbbdf7d665a62b6ab99439a8082bcc91aaa4294e9a61",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:abc8371938ec2d16e2f01b378f387889593640f2de7e3533e99bf68d8622d970",
+    "marketplace.json": "sha256:d72f857062298b0a85d2f6918bc0d644872c80c756cf78aa96b36a4f6a7ace47",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:d77ad7da5318c40af69c77e987195929681e257e08839893d58ee089c127726e",
+    "SKILL.md": "sha256:69c703f5e208dda61093ec64fef7fe3bcd71b3c014209cac38be186ae75b97e0"
+  }
+}

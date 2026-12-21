@@ -1,0 +1,18 @@
+{
+  "format": "qzzn-skill-integrity",
+  "schemaVersion": 1,
+  "packageId": "qzzn.skill.official.situation-analysis",
+  "releaseVersion": "1.0.0",
+  "publisherId": "qzzn.com",
+  "keyId": "qzzn-official-2026-01",
+  "files": {
+    "evals/cases.jsonl": "sha256:24bc9986323ab1e0d58f45ff31c0987759f10da1a0a9ec5e0d06b68b5c250b9c",
+    "evals/rubric.json": "sha256:cd83ddea8e073f5f989b8f186fc52642f763d2ec50db6c2bf2ab96773dec83f0",
+    "learning.json": "sha256:11c1cad1c4164069df1674f29768eb20062d54a374fcc82e9d104bbab4dfcd5f",
+    "manifest.json": "sha256:053321096dff1470e190dc3ad1774dd5c504b0bc4161b021f54a1e4e60eb15ad",
+    "marketplace.json": "sha256:2bbbd1e2b5a3f5e3d56c263df41a391e6787f1a804a494dd0c64f6fc7c2b624a",
+    "NOTICE": "sha256:446f914548ba98adc224c25514cb88974cd8bd4b54b995656bd3becf0297de2d",
+    "rules.json": "sha256:096318c38e8aeda893561620d0f231ee5ade9c28d38b308246d446debcf54837",
+    "SKILL.md": "sha256:dcf87838b9a67fc107e9aacdcad6506e2fbaf55131837bba2791110524dfffc3"
+  }
+}

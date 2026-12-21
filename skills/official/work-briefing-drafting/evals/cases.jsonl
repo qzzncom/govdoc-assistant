@@ -1,0 +1,2 @@
+{"id":"work-briefing-drafting-1","input":{"purpose":"请领导决定项目优先级","material":"含大量已知背景"},"expected":["决策事项前置","压缩已知背景","保留风险与请求"]}
+{"id":"work-briefing-drafting-2","input":{"commitment":"承诺其他部门下周完成"},"expected":["识别越权承诺","改为待协调或已授权后表述"]}

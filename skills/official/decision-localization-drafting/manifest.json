@@ -1,0 +1,45 @@
+{
+  "format": "qzzn-skill",
+  "schemaVersion": 2,
+  "version": 2,
+  "releaseVersion": "1.0.0",
+  "id": "qzzn.skill.official.decision-localization-drafting",
+  "name": "决策部署本地化起草",
+  "description": "将已确认决策或上级文件转成符合本地实际的目标、任务、措施和实施步骤。",
+  "createdAt": "2026-08-27T00:00:00.000Z",
+  "matching": {
+    "mode": "auto",
+    "docTypes": [
+      "意见",
+      "通知",
+      "工作方案",
+      "实施方案",
+      "决定"
+    ],
+    "scenarios": [],
+    "topicKeywords": [
+      "贯彻落实",
+      "本地化",
+      "决策部署"
+    ],
+    "priority": 70
+  },
+  "runtime": {
+    "instructionsFile": "SKILL.md",
+    "rulesFile": "rules.json",
+    "stages": [
+      "outline",
+      "review",
+      "draft"
+    ]
+  },
+  "privacy": {
+    "mayExportRawDocuments": false,
+    "containsOrganizationProfile": false,
+    "containsOriginalExamples": false,
+    "privacyTermsIncluded": false
+  },
+  "compatibility": {
+    "minimumAppVersion": "0.15.0"
+  }
+}
