@@ -1,6 +1,6 @@
 # 求知指南公文助手
 
-[下载 macOS 安装包（Apple 芯片）](https://github.com/qzzncom/govdoc-assistant/releases/download/v0.21.0-rc.16/govdoc-assistant-0.21.0-rc.16-macos-arm64.dmg) · [查看版本说明](https://github.com/qzzncom/govdoc-assistant/releases/tag/v0.21.0-rc.16) · [软件官网](https://qzzn.com/gw)
+[下载 Windows 安装包（x64）](https://github.com/qzzncom/govdoc-assistant/releases/download/v0.21.0-rc.16/govdoc-assistant-0.21.0-rc.16-windows-x64-setup.exe) · [下载 macOS 安装包（Apple 芯片）](https://github.com/qzzncom/govdoc-assistant/releases/download/v0.21.0-rc.16/govdoc-assistant-0.21.0-rc.16-macos-arm64.dmg) · [查看版本说明](https://github.com/qzzncom/govdoc-assistant/releases/tag/v0.21.0-rc.16) · [软件官网](https://qzzn.com/gw)
 
 **源码编译**　[复制给 Agent](#交给-agent-编译) · [macOS](#macos-编译与签名) · [Windows](#windows-编译) · [统信 UOS](#统信-uos-兼容编译)
 
@@ -30,7 +30,10 @@
 
 ## 安装与首次使用
 
-当前版本为 **0.21.0-rc.16**，提供 Apple 芯片 Mac 的候选安装包。打开 DMG，将“求知指南公文助手”拖入“应用程序”。此包使用本地临时签名，未经 Apple 公证。发布页附有 SHA-256 校验值。
+当前候选版本为 **0.21.0-rc.16**。可在[发布页](https://github.com/qzzncom/govdoc-assistant/releases/tag/v0.21.0-rc.16)查看 SHA-256 校验值和校验方法。
+
+- **Windows x64**　双击下载的 `.exe`，按向导安装。此安装程序未签名。
+- **macOS（Apple 芯片）**　打开 DMG，将“求知指南公文助手”拖入“应用程序”。此包使用本地临时签名，未经 Apple 公证。
 
 首次使用可以先在“文稿工作区”新建空白文稿。要使用模型写作，请从“模型与设置”选择服务。文稿默认在本机保存。启用外部服务时，请在发送前核对材料范围和接收方。安装包不含语音模型权重。
 
@@ -67,7 +70,7 @@
 
 ## 从源码构建
 
-以下步骤对应 [v0.21.0-rc.16](https://github.com/qzzncom/govdoc-assistant/tree/v0.21.0-rc.16)。macOS 已在 Apple 芯片上构建。Windows 和统信 UOS 提供试编译步骤，尚未在对应系统实机验证。
+以下步骤对应 [v0.21.0-rc.16](https://github.com/qzzncom/govdoc-assistant/tree/v0.21.0-rc.16)。已提供 Windows x64 和 Apple 芯片 Mac 的安装包。统信 UOS 的编译步骤尚未在实机上验证。
 
 ### 交给 Agent 编译
 
