@@ -8,6 +8,24 @@
 
 [阅读完整软件介绍](docs/软件介绍.md) · [开发、打包与验收说明](docs/gpui-desktop.md)
 
+## 界面预览
+
+以下是 macOS 版的实机截图，文稿和数据均为演示内容。点击图片可查看原图。
+
+[![工作台提供智能交办、最近文稿和常用文种入口](docs/screenshots/workbench.png)](docs/screenshots/workbench.png?raw=true)
+
+| 文稿工作区 · 编排正文和表格 | 技能中心 · 查看写作步骤和所需材料 |
+| :---: | :---: |
+| [![文稿编辑器中的格式工具栏、标尺、表格和分页标记](docs/screenshots/editor.png)](docs/screenshots/editor.png?raw=true) | [![深色模式下的内置写作技能和使用说明](docs/screenshots/skills.png)](docs/screenshots/skills.png?raw=true) |
+
+| 版本对照 · 逐条核对修订 | 事实溯源 · 点击数字核对原文 |
+| :---: | :---: |
+| [![并排对比两个版本，突出显示新增的排查统计表](docs/screenshots/revisions.png)](docs/screenshots/revisions.png?raw=true) | [![选中文稿中的数字 25，在右侧查看排查台账中的对应原文](docs/screenshots/sources.png)](docs/screenshots/sources.png?raw=true) |
+
+| 送审留档 · 锁定版本并记录审稿意见 | 版式预览 · 核对红头、发文字号和签发人 |
+| :---: | :---: |
+| [![锁定的送审稿及右侧的审稿结果和复审意见](docs/screenshots/review.png)](docs/screenshots/review.png?raw=true) | [![带有发文机关标志、发文字号和签发人的 A4 公文预览](docs/screenshots/layout.png)](docs/screenshots/layout.png?raw=true) |
+
 ## 安装与首次使用
 
 当前版本为 **0.21.0-rc.16**，提供 Apple 芯片 Mac 的候选安装包。打开 DMG，将“求知指南公文助手”拖入“应用程序”。此包使用本地临时签名，未经 Apple 公证。发布页附有 SHA-256 校验值。
