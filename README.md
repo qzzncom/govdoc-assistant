@@ -2,6 +2,8 @@
 
 [下载 macOS 安装包（Apple 芯片）](https://github.com/qzzncom/govdoc-assistant/releases/download/v0.21.0-rc.16/govdoc-assistant-0.21.0-rc.16-macos-arm64.dmg) · [查看版本说明](https://github.com/qzzncom/govdoc-assistant/releases/tag/v0.21.0-rc.16) · [软件官网](https://qzzn.com/gw)
 
+**源码编译**　[复制给 Agent](#交给-agent-编译) · [macOS](#macos-编译与签名) · [Windows](#windows-编译) · [统信 UOS](#统信-uos-兼容编译)
+
 求知指南公文助手是一款免费开源的中文公文写作软件。它通过本地检索增强生成（RAG）查找政策依据、历史公文和本次业务材料，借助 DeepSeek Harness（DSH）智能体循环完成多轮取材与起草，支持提纲审阅、独立会审、事实核对、版本对比和 Word 模板导出。
 
 当前默认桌面端使用 Rust 和 GPUI Kit。窗口、资料索引、文稿版本、模型访问和文件处理在本机进程中运行。打开工作台即可输入交办要求，或直接从通知、请示、报告、函、纪要、工作总结开始。未配置模型时仍可检索、撰写和导出。
@@ -65,7 +67,120 @@
 
 ## 从源码构建
 
-本仓库只包含当前 Rust 原生版及其构建所需资源。使用 Rust 2024 版工具链、pnpm 10.34.10 和 Node.js 官方独立发行包。当前 macOS 构建使用 Node.js 24.24.0 和 Xcode 命令行工具。
+以下步骤对应 [v0.21.0-rc.16](https://github.com/qzzncom/govdoc-assistant/tree/v0.21.0-rc.16)。macOS 已在 Apple 芯片上构建。Windows 和统信 UOS 提供试编译步骤，尚未在对应系统实机验证。
+
+### 交给 Agent 编译
+
+无需手动下载源码。把下面的指令复制给能访问 GitHub 并在目标电脑上执行命令的 DSH、WorkBuddy 或其他编程助手。
+
+```text
+请在这台电脑上从源码编译求知指南公文助手。
+先读取 https://raw.githubusercontent.com/qzzncom/govdoc-assistant/main/README.md 的“从源码构建”一节，识别本机系统和 CPU 架构。
+从 https://github.com/qzzncom/govdoc-assistant 获取标签 v0.21.0-rc.16 的源码，使用新目录，保留已有工作和已安装的应用。
+核对 docs/gpui-desktop.md、package.json 和 scripts/package-rust.mjs，按对应平台的步骤检查环境、安装锁定依赖并打包。
+在 Mac 上校验本地临时签名。在 Windows 或统信 UOS 上确认可执行文件与 resources 目录齐全。
+不要关闭系统安全检查。完成后告诉我应用的完整路径、启动方法和实际验证结果。若失败，请说明卡在哪一步及具体原因。
+```
+
+### 获取源码与准备环境
+
+首次构建需要联网获取依赖。在可写目录里运行以下命令。已有对应标签源码时直接进入项目根目录即可。
+
+```sh
+git clone --depth 1 --branch v0.21.0-rc.16 https://github.com/qzzncom/govdoc-assistant.git
+cd govdoc-assistant
+```
+
+- **原生界面**使用支持 Rust 2024 Edition 的稳定版 Rust 和 Cargo。各平台的系统依赖见下文。
+- **完整打包**需要 pnpm 10.34.10、npm 和匹配目标架构的官方 Node.js 独立发行包。建议使用构建 Mac 版时采用的 Node.js 24.24.0，并保留原始 `LICENSE`。内置 DSH 要求 Node.js `^24.22.3` 或 `>=26.13.1`。
+- **构建产物**位于 `release/rust-0.21.0-rc.16-dsh-0.3.0-rc.4/`。下文中的路径均相对于项目根目录。打包脚本会安装锁定版本的 DSH 运行依赖。
+
+### macOS 编译与签名
+
+适用于 Apple 芯片 Mac。准备 Xcode 命令行工具，可用 `xcode-select -p` 检查。若尚未安装，运行 `xcode-select --install`，完成安装后再构建。
+
+```sh
+pnpm install --frozen-lockfile &&
+pnpm package:app
+```
+
+[打包脚本](scripts/package-rust.mjs)会编译本地转写组件，无需下载语音模型权重。它还会自动生成并校验[本地临时签名（ad hoc）](https://developer.apple.com/documentation/security/seccodesignatureflags/adhoc)，无需自备证书。当前发布包未使用 Apple Developer ID 证书签名，也未经过 Apple 公证。临时签名无法证明发布者身份，macOS 可能提示无法验证开发者。
+
+打包完成后，可用以下命令复核签名并打开应用。
+
+```sh
+app="release/rust-0.21.0-rc.16-dsh-0.3.0-rc.4/求知指南公文助手.app"
+codesign --verify --strict --deep "$app" && open "$app"
+```
+
+如需制作 DMG，可在安装依赖后将 `pnpm package:app` 换成 `pnpm dist:mac`。
+
+### Windows 编译
+
+以下以 Windows x64 和 PowerShell 为例。安装 Visual Studio Build Tools，勾选「使用 C++ 的桌面开发」，包含 MSVC 和 Windows SDK。通过 rustup 安装稳定版 Rust MSVC 工具链，详见[微软的 Windows Rust 环境配置指南](https://learn.microsoft.com/zh-cn/windows/dev-environment/rust/setup)。
+
+打开新的 PowerShell，进入项目根目录，检查 `rustc -vV` 的主机架构是否为 `x86_64-pc-windows-msvc`。先试运行原生界面，测试中文输入和 DOCX 导出，再关闭应用。
+
+```powershell
+rustc -vV
+cargo run --release --locked --manifest-path apps/gpui/Cargo.toml
+```
+
+准备好 Windows x64 版 Node.js 和 pnpm 后，执行完整打包。
+
+```powershell
+pnpm.cmd install --frozen-lockfile
+if ($LASTEXITCODE -eq 0) { pnpm.cmd package:app }
+```
+
+打包成功后，在项目根目录运行以下命令。也可在资源管理器中双击 `qzzn-desktop.exe`。移动应用时请保留同目录的 `resources` 文件夹。
+
+```powershell
+& ".\release\rust-0.21.0-rc.16-dsh-0.3.0-rc.4\求知指南公文助手\qzzn-desktop.exe"
+```
+
+### 统信 UOS 兼容编译
+
+以下以使用 APT 的统信桌面版为例。先[核对系统和处理器架构](https://faq.uniontech.com/desktop/f435/8f32/6612)，在目标架构上原生编译。
+
+```sh
+cat /etc/os-release
+uname -m
+dpkg --print-architecture
+```
+
+以下开发包供 amd64（x86_64）和 arm64（aarch64）环境参考。龙芯 LoongArch、申威等平台需先确认 Rust、Node.js 和图形驱动支持。先用 `-s` 模拟安装，根据当前系统软件源调整包名。确认没有依赖冲突后，由有权限的管理员去掉 `-s` 执行安装。
+
+```sh
+apt-get -s install build-essential pkg-config cmake \
+  clang libclang-dev libasound2-dev libfontconfig1-dev \
+  libx11-dev libx11-xcb-dev libxcb1-dev libxcb-xkb-dev \
+  libxkbcommon-dev libxkbcommon-x11-dev \
+  libwayland-dev libvulkan-dev
+```
+
+在图形桌面中以普通用户运行，先验证原生界面。
+
+```sh
+cargo run --release --locked --manifest-path apps/gpui/Cargo.toml
+```
+
+检查中文输入、保存、DOCX 导出和 WPS 打开。若窗口空白或启动失败，请核对显卡驱动、Vulkan 支持及 X11 或 Wayland 会话。关闭应用后，如需随包提供 DSH 深度起草，准备与本机架构匹配的 Node.js 和 pnpm，再执行以下命令。
+
+```sh
+pnpm install --frozen-lockfile &&
+pnpm package:app
+```
+
+打包成功后，运行以下命令。保留程序旁的 `resources` 目录。此步骤生成应用目录，不生成 `.deb`。Apple 芯片版专用的本地转写组件不会随 Linux 版打包。
+
+```sh
+./release/rust-0.21.0-rc.16-dsh-0.3.0-rc.4/求知指南公文助手/qzzn-desktop
+```
+
+### 开发与测试
+
+如需在工作区运行测试和开发版，可执行以下命令。
 
 ```sh
 pnpm install --frozen-lockfile
@@ -73,8 +188,6 @@ npm ci --prefix apps/harness-sidecar --ignore-scripts
 pnpm test:rust
 pnpm dev
 ```
-
-使用 `pnpm package:app` 生成独立应用，或在 macOS 上用 `pnpm dist:mac` 生成 DMG。打包命令会安装锁定版本的 DSH 运行依赖。Apple 芯片版还会编译本地转写工具，无需下载语音模型即可构建。
 
 - [桌面端使用与构建说明](docs/gpui-desktop.md)
 - [版本锁定和智能体来源](harness/upstream.lock.json)
